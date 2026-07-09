@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 赋能教育</title>
+    <link>https://wm5857tyj9-collab.github.io/ai-edu-blog</link>
+    <description>关注 AI 与教育融合的个人博客</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 08 Jul 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://wm5857tyj9-collab.github.io/ai-edu-blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 导师：个性化学习的革命</title>
+      <link>https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=ai-tutor-revolution</link>
+      <guid isPermaLink="true">https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=ai-tutor-revolution</guid>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
+      <author>育见 AI</author>
+      <category>个性化学习</category>
+      <category>大模型</category>
+      <category>智能辅导</category>
+      <description><![CDATA[<h1>AI 导师：个性化学习的革命</h1>
+<blockquote>
+<p>当一位老师要面对 50 个学生，个性化往往只是奢望。但大模型的出现，让&quot;一对一专属导师&quot;第一次具备了规模化普及的可能。</p>
+</blockquote>
+<h2>为什么传统课堂难以个性化</h2>
+<p>在常规的班级授课中，教师面临一个结构性矛盾：</p>
+<ul>
+<li><strong>进度统一</strong>：按中等水平推进，快者觉得无聊，慢者跟不上。</li>
+<li><strong>反馈滞后</strong>：一次作业往往要等一两天才能拿到批改。</li>
+<li><strong>精力有限</strong>：老师的时间被批改、备课大量占据，难以关注每个孩子的状态。</li>
+</ul>
+<p>这并非老师不负责，而是<strong>物理资源的天花板</strong>。</p>
+<h2>大模型如何成为&quot;专属导师&quot;</h2>
+<p>大语言模型天然具备三种能力，恰好弥补上述短板：</p>
+<ol>
+<li><strong>即时反馈</strong>：学生写一句、问一题，立刻得到针对性讲解。</li>
+<li><strong>无限耐心</strong>：同一个知识点可以换十种说法，直到学生听懂。</li>
+<li><strong>自适应难度</strong>：根据学生的回答动态调整提问深度。</li>
+</ol>
+<p>下面是一段用 Python 调用大模型做&quot;苏格拉底式提问&quot;的简化示例：</p>
+<pre><code class="language-python">from openai import OpenAI
+
+client = OpenAI()
+
+def socratic_tutor(question, student_answer):
+    prompt = f&quot;&quot;&quot;你是一位耐心的中学物理导师，采用苏格拉底式提问法。
+不要直接给答案，而是通过追问引导学生自己思考。
+
+学生问题：{question}
+学生回答：{student_answer}
+请给出下一个引导性问题。&quot;&quot;&quot;
+    resp = client.chat.completions.create(
+        model=&quot;gpt-4o-mini&quot;,
+        messages=[{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: prompt}],
+    )
+    return resp.choices[0].message.content
+
+print(socratic_tutor(&quot;为什么天空是蓝色的？&quot;, &quot;因为光被反射了。&quot;))
+</code></pre>
+<h2>关键不在于&quot;给答案&quot;，而在于&quot;会提问&quot;</h2>
+<p>真正有效的 AI 导师，不是答案机器，而是<strong>思考的陪练</strong>。研究显示，被动接受答案的学生 retention 很低；而通过引导式提问，学生更能建立长期记忆与迁移能力。</p>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>学生角色</th>
+<th>长期效果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>直接给答案</td>
+<td>被动接收</td>
+<td>易遗忘，难迁移</td>
+</tr>
+<tr>
+<td>引导式提问</td>
+<td>主动建构</td>
+<td>理解深，能应用</td>
+</tr>
+</tbody></table>
+<h2>实践建议</h2>
+<ul>
+<li><strong>设定边界</strong>：AI 不替代老师，而是老师的&quot;助教&quot;与学生的&quot;陪练&quot;。</li>
+<li><strong>保留人际温度</strong>：情感支持、价值观引导仍须人类教师完成。</li>
+<li><strong>关注公平</strong>：确保薄弱校也能以低成本获得同等能力的 AI 导师。</li>
+</ul>
+<blockquote>
+<p>技术最大的善意，是让原本稀缺的优质陪伴，变得人人可及。</p>
+</blockquote>
+]]></description>
+    </item>
+    <item>
+      <title>用 AI 把老师从重复劳动中解放出来</title>
+      <link>https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=teacher-freeup</link>
+      <guid isPermaLink="true">https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=teacher-freeup</guid>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
+      <author>育见 AI</author>
+      <category>教师减负</category>
+      <category>智能教学</category>
+      <category>自动化</category>
+      <description><![CDATA[<h1>用 AI 把老师从重复劳动中解放出来</h1>
+<p>备课、批改、出题、写评语……一位中学老师日均要处理大量<strong>低创造性</strong>的事务性工作。AI 不是来抢饭碗的，而是来&quot;洗碗&quot;的——把老师还给学生。</p>
+<h2>老师时间都去哪了</h2>
+<p>一项非官方调研中，教师的时间大致分布如下：</p>
+<ul>
+<li>备课与教研：约 30%</li>
+<li>批改与反馈：约 25%</li>
+<li>行政与填表：约 20%</li>
+<li><strong>真正用于师生互动</strong>：不到 25%</li>
+</ul>
+<p>也就是说，超过一半的精力消耗在可自动化的环节。</p>
+<h2>三个最值得自动化的场景</h2>
+<h3>1. 智能出题与组卷</h3>
+<p>给定知识点与难度，AI 可在几秒内生成区分度良好的题目，并附参考答案与解析。</p>
+<pre><code class="language-python">def generate_quiz(topic, difficulty=&quot;中等&quot;, n=5):
+    prompt = f&quot;请为「{topic}」生成 {n} 道{difficulty}难度的选择题，\
+每题含 4 个选项、正确答案与解析，用 JSON 返回。&quot;
+    # 调用大模型并返回结构化结果
+    return llm_json(prompt)
+</code></pre>
+<h3>2. 作文与开放性作业的初评</h3>
+<p>AI 可做<strong>首轮结构性反馈</strong>（结构、论点、证据），把老师从&quot;找错别字&quot;中解放，聚焦高阶判断。</p>
+<blockquote>
+<p>注意：AI 评语应作为参考，最终评价权与责任始终保留在人类教师手中。</p>
+</blockquote>
+<h3>3. 个性化学习报告</h3>
+<p>把课堂表现、作业数据喂给模型，自动生成面向家长与学生的<strong>可读报告</strong>，而非冷冰冰的分数。</p>
+<h2>落地要点</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>AI 能做</th>
+<th>AI 不该做</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>出题</td>
+<td>生成初稿、变式</td>
+<td>决定考核目标</td>
+</tr>
+<tr>
+<td>批改</td>
+<td>结构反馈、错别字</td>
+<td>最终成绩判定</td>
+</tr>
+<tr>
+<td>沟通</td>
+<td>起草家长信</td>
+<td>情感关怀本身</td>
+</tr>
+</tbody></table>
+<p><strong>核心原则</strong>：AI 处理&quot;量&quot;，老师把握&quot;质&quot;与&quot;温度&quot;。</p>
+]]></description>
+    </item>
+    <item>
+      <title>学习分析：用数据 early-warning 掉队的学生</title>
+      <link>https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=learning-analytics</link>
+      <guid isPermaLink="true">https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=learning-analytics</guid>
+      <pubDate>Sat, 04 Jul 2026 00:00:00 GMT</pubDate>
+      <author>育见 AI</author>
+      <category>学习分析</category>
+      <category>数据驱动</category>
+      <category>智能教学</category>
+      <description><![CDATA[<h1>学习分析：用数据 early-warning 掉队的学生</h1>
+<p>教育的悲剧，常常不是&quot;教不会&quot;，而是&quot;没及时发现&quot;。学习分析（Learning Analytics）结合 AI，让<strong>早期预警</strong>成为可能。</p>
+<h2>从&quot;事后补救&quot;到&quot;事前干预&quot;</h2>
+<p>传统模式里，一名学生往往要考砸一两次，老师才意识到他掉队了。而通过学习行为数据，我们可以在问题发生前就看到信号：</p>
+<ul>
+<li>作业提交时间持续推迟</li>
+<li>视频观看完成率下降</li>
+<li>论坛提问从&quot;怎么算&quot;变成&quot;听不懂&quot;</li>
+<li>登录频次与活跃度滑坡</li>
+</ul>
+<h2>一个简单的预警分数</h2>
+<p>用几个行为特征加权，即可得到一个&quot;风险分&quot;：</p>
+<pre><code class="language-python">def risk_score(s):
+    # s 为某学生的行为特征
+    score = (
+        0.3 * (1 - s[&quot;video_completion&quot;]) +
+        0.25 * s[&quot;late_submit_rate&quot;] +
+        0.25 * (1 - s[&quot;forum_activity&quot;]) +
+        0.2 * s[&quot;login_drop&quot;]
+    )
+    return round(score, 3)
+
+student = {&quot;video_completion&quot;: 0.4, &quot;late_submit_rate&quot;: 0.6,
+           &quot;forum_activity&quot;: 0.2, &quot;login_drop&quot;: 0.5}
+print(&quot;风险分:&quot;, risk_score(student))  # 越高越需要关注
+</code></pre>
+<h2>预警之后，才是重点</h2>
+<p>数据只是起点。<strong>真正的价值在于干预</strong>：</p>
+<ol>
+<li>系统标记高风险学生</li>
+<li>导师收到提醒，一对一沟通</li>
+<li>调整学习路径或提供补学资源</li>
+<li>持续追踪，闭环验证</li>
+</ol>
+<blockquote>
+<p>算法可以告诉你&quot;谁可能掉队&quot;，但只有人才知道&quot;为什么&quot;，以及&quot;怎么办&quot;。</p>
+</blockquote>
+<h2>伦理红线</h2>
+<ul>
+<li><strong>透明</strong>：让学生知道被如何评估。</li>
+<li><strong>公平</strong>：避免对弱势群体的系统性偏见。</li>
+<li><strong>最小必要</strong>：只收集与学习相关的数据。</li>
+</ul>
+<p>用数据守护成长，而非用数据给人贴标签。</p>
+]]></description>
+    </item>
+    <item>
+      <title>AI 素养：未来十年最重要的底层能力</title>
+      <link>https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=ai-literacy</link>
+      <guid isPermaLink="true">https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=ai-literacy</guid>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
+      <author>育见 AI</author>
+      <category>AI素养</category>
+      <category>大模型</category>
+      <category>教育研究</category>
+      <description><![CDATA[<h1>AI 素养：未来十年最重要的底层能力</h1>
+<p>当 AI 成为像水电一样的基础设施，真正的分水岭不再是&quot;会不会用工具&quot;，而是<strong>有没有 AI 素养（AI Literacy）</strong>。</p>
+<h2>什么是 AI 素养</h2>
+<p>AI 素养不是学会写 prompt 的速成技巧，而是理解、评估并与 AI 协作的一组综合能力：</p>
+<ul>
+<li><strong>认知</strong>：知道 AI 能做什么、不能做什么、为什么会&quot;幻觉&quot;。</li>
+<li><strong>批判</strong>：对 AI 的输出保持质疑，能交叉验证。</li>
+<li><strong>共创</strong>：把 AI 当作协作者，而非答案机。</li>
+<li><strong>伦理</strong>：理解偏见、隐私与责任归属。</li>
+</ul>
+<h2>一个思维框架：4C</h2>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>关键问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Comprehension 理解</td>
+<td>它是怎么得出这个结论的？</td>
+</tr>
+<tr>
+<td>Critique 批判</td>
+<td>这个答案可靠吗？证据在哪？</td>
+</tr>
+<tr>
+<td>Creation 创造</td>
+<td>我如何与它一起产出更好的东西？</td>
+</tr>
+<tr>
+<td>Conscience 良知</td>
+<td>这样用公平吗？会带来什么后果？</td>
+</tr>
+</tbody></table>
+<h2>在课堂上如何培养</h2>
+<h3>给学生的练习</h3>
+<ul>
+<li>让 AI 先给答案，学生<strong>找茬</strong>并指出错误。</li>
+<li>对比&quot;直接问&quot;与&quot;分步引导问&quot;的结果差异。</li>
+<li>用 AI 起草，自己重写并说明改了什么、为什么。</li>
+</ul>
+<h3>给老师的提醒</h3>
+<blockquote>
+<p>不要禁止用 AI，而要<strong>重新设计任务</strong>——让单纯&quot;搜得到答案&quot;的作业失效，转向需要判断、整合与表达的高阶任务。</p>
+</blockquote>
+<h2>警惕两种极端</h2>
+<ul>
+<li>❌ <strong>神化</strong>：认为 AI 无所不能，放弃独立思考。</li>
+<li>❌ <strong>妖魔化</strong>：因恐惧而全面禁用，反而让孩子在未来的竞争中失语。</li>
+</ul>
+<p>平衡之道，是<strong>在真实使用中学会负责任地使用</strong>。</p>
+]]></description>
+    </item>
+    <item>
+      <title>从 0 到 1：搭一个最小可用的 AI 学习助手</title>
+      <link>https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=build-mini-tutor</link>
+      <guid isPermaLink="true">https://wm5857tyj9-collab.github.io/ai-edu-blog/post.html?slug=build-mini-tutor</guid>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 GMT</pubDate>
+      <author>育见 AI</author>
+      <category>实践教程</category>
+      <category>大模型</category>
+      <category>自动化</category>
+      <description><![CDATA[<h1>从 0 到 1：搭一个最小可用的 AI 学习助手</h1>
+<p>理论说了这么多，动手做一个才踏实。本文用最少依赖，搭一个能<strong>问答 + 推荐学习资源</strong>的迷你助手原型。</p>
+<h2>整体结构</h2>
+<pre><code>mini-tutor/
+├── app.py          # 后端接口
+├── prompts.py      # 提示词模板
+└── data/
+    └── resources.json  # 学习资源库
+</code></pre>
+<h2>1. 提示词模板</h2>
+<p>好的系统提示词，决定了助手的&quot;人格&quot;与边界：</p>
+<pre><code class="language-python"># prompts.py
+TUTOR_SYSTEM = &quot;&quot;&quot;你是一位严谨的学科辅导助手。
+规则：
+1. 不会的内容坦诚说&quot;不清楚&quot;，绝不编造。
+2. 优先启发思考，而非直接给最终答案。
+3. 若问题涉及安全或价值观，温和引导到合适方向。
+4. 回答用中文，必要时配示例。&quot;&quot;&quot;
+</code></pre>
+<h2>2. 后端接口</h2>
+<pre><code class="language-python"># app.py
+from fastapi import FastAPI
+from pydantic import BaseModel
+from openai import OpenAI
+from prompts import TUTOR_SYSTEM
+
+app = FastAPI()
+client = OpenAI()
+
+class ChatReq(BaseModel):
+    message: str
+
+@app.post(&quot;/chat&quot;)
+def chat(req: ChatReq):
+    resp = client.chat.completions.create(
+        model=&quot;gpt-4o-mini&quot;,
+        messages=[
+            {&quot;role&quot;: &quot;system&quot;, &quot;content&quot;: TUTOR_SYSTEM},
+            {&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: req.message},
+        ],
+    )
+    return {&quot;reply&quot;: resp.choices[0].message.content}
+</code></pre>
+<h2>3. 资源推荐（基于标签匹配）</h2>
+<pre><code class="language-python">import json
+
+def recommend(tags, top_k=3):
+    with open(&quot;data/resources.json&quot;, encoding=&quot;utf-8&quot;) as f:
+        pool = json.load(f)
+    scored = sorted(
+        pool,
+        key=lambda r: len(set(r[&quot;tags&quot;]) &amp; set(tags)),
+        reverse=True,
+    )
+    return scored[:top_k]
+</code></pre>
+<h2>4. 把它跑起来</h2>
+<pre><code class="language-bash">pip install fastapi openai uvicorn
+uvicorn app:app --reload
+</code></pre>
+<p>打开 <code>http://127.0.0.1:8000/docs</code> 即可在交互式文档里测试。</p>
+<h2>下一步可以加什么</h2>
+<ul>
+<li>🔐 学生账号与学习记录持久化</li>
+<li>📈 根据历史推荐个性化路径</li>
+<li>🧑‍🏫 教师后台查看班级整体薄弱点</li>
+</ul>
+<blockquote>
+<p>原型的价值不在于完美，而在于让你<strong>真正理解</strong>每一层在做什么。先跑起来，再迭代。</p>
+</blockquote>
+]]></description>
+    </item>
+  </channel>
+</rss>

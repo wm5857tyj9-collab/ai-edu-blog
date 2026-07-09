@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于 · AI 赋能教育</title>
+  <meta name="description" content="关于「AI 赋能教育」博客与作者育见 AI：为什么相信技术应当服务于每一个学习者的成长。" />
+  <link rel="canonical" id="canonical" href="https://wm5857tyj9-collab.github.io/ai-edu-blog/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AI 赋能教育" />
+  <meta property="og:title" content="关于 · AI 赋能教育" />
+  <meta property="og:description" content="关于「AI 赋能教育」博客与作者育见 AI。" />
+  <meta property="og:url" content="https://wm5857tyj9-collab.github.io/ai-edu-blog/about.html" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="关于 · AI 赋能教育" />
+  <meta name="twitter:description" content="关于「AI 赋能教育」博客与作者育见 AI。" />
+  <link rel="alternate" type="application/rss+xml" title="AI 赋能教育 · RSS" href="rss.xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="logo">AI</span>
+        <span>AI 赋能教育</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">文章</a>
+        <a href="about.html" class="active">关于</a>
+        <a href="rss.xml" title="RSS 订阅">RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="about-wrap">
+      <aside class="about-card">
+        <div class="about-avatar">育</div>
+        <h3>育见 AI</h3>
+        <div class="role">教育科技研究者 / 博客作者</div>
+        <p style="color:var(--text-soft);font-size:.9rem;margin:0">
+          相信技术应当温柔地服务于人，而非替代人。
+        </p>
+        <div class="stats">
+          <div><div class="n" id="statPosts">0</div><div class="l">篇文章</div></div>
+          <div><div class="n">12+</div><div class="l">实践项目</div></div>
+          <div><div class="n">∞</div><div class="l">好奇心</div></div>
+        </div>
+      </aside>
+
+      <section class="about-body">
+        <h2>关于这个博客</h2>
+        <p>
+          欢迎来到 <strong>AI 赋能教育</strong>。这里是我沉淀与分享的一方小天地——
+          聚焦人工智能（尤其是大语言模型）如何真实地改变教与学的形态。
+          我不会鼓吹技术万能，也不会陷入「AI 取代老师」的焦虑叙事，
+          而是更关心一个个具体的问题：怎样让薄弱校的孩子也能拥有专属辅导？
+          怎样把老师从重复劳动中解放出来，回归育人的本质？
+        </p>
+        <p>
+          每一篇文章都尽量基于一线实践或可验证的研究，兼顾可读性与可操作性。
+          如果你也是教育一线的探索者、技术开发者或关心孩子成长的家长，
+          希望这里的文字能给你一点启发。
+        </p>
+
+        <h2 style="margin-top:1.6em">我关注的几个方向</h2>
+        <div class="principle">
+          <div class="p">
+            <div class="ic">🎯</div>
+            <h4>个性化学习</h4>
+            <p>用自适应系统与 AI 导师，让每个学习者按自己的节奏前进。</p>
+          </div>
+          <div class="p">
+            <div class="ic">🧑‍🏫</div>
+            <h4>教师减负</h4>
+            <p>把备课、批改、出题等重复工作交给 AI，老师专注育人。</p>
+          </div>
+          <div class="p">
+            <div class="ic">📊</div>
+            <h4>学习分析</h4>
+            <p>用数据洞察学习过程，早发现、早干预、早支持。</p>
+          </div>
+          <div class="p">
+            <div class="ic">🌱</div>
+            <h4>AI 素养</h4>
+            <p>培养人与 AI 协作的能力，而非被其替代的恐慌。</p>
+          </div>
+        </div>
+
+        <h2 style="margin-top:1.6em">怎么用这个站点</h2>
+        <p>
+          首页可按 <strong>标签</strong> 筛选文章、用关键词搜索；点击任意卡片进入
+          <strong>文章详情</strong>，正文采用 Markdown 渲染，支持代码块、表格与引用。
+          想加文章？在 <code>content/posts/</code> 放一个 <code>.md</code> 文件，
+          并在 <code>content/manifest.json</code> 登记元信息即可。
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © <span id="year"></span> AI 赋能教育 · 用技术点亮每一个学习瞬间 ·
+      <a href="index.html">文章列表</a> · <a href="rss.xml">RSS 订阅</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    fetch("content/manifest.json")
+      .then((r) => r.json())
+      .then((d) => {
+        document.getElementById("statPosts").textContent = (d.posts || []).length;
+        var base = ((d.site && d.site.url) || location.origin).replace(/\/+$/, "");
+        var u = base + "/about.html";
+        var c = document.getElementById("canonical"); if (c) c.href = u;
+        var og = document.querySelector('meta[property="og:url"]'); if (og) og.content = u;
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

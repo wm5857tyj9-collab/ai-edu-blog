@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 赋能教育 · 个人博客</title>
+  <meta name="description" content="一个关注 AI 与教育融合的个人博客，分享大模型、个性化学习与智能教学的一线思考。" />
+  <link rel="canonical" id="canonical" href="https://wm5857tyj9-collab.github.io/ai-edu-blog/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AI 赋能教育" />
+  <meta property="og:title" content="AI 赋能教育 · 个人博客" />
+  <meta property="og:description" content="关注 AI 与教育融合，分享大模型、个性化学习与智能教学的一线思考。" />
+  <meta property="og:url" content="https://wm5857tyj9-collab.github.io/ai-edu-blog/" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI 赋能教育 · 个人博客" />
+  <meta name="twitter:description" content="关注 AI 与教育融合，分享大模型、个性化学习与智能教学的一线思考。" />
+  <link rel="alternate" type="application/rss+xml" title="AI 赋能教育 · RSS" href="rss.xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "AI 赋能教育",
+    "description": "关注 AI 与教育融合的个人博客，分享大模型、个性化学习与智能教学的一线思考。",
+    "inLanguage": "zh-CN"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="logo">AI</span>
+        <span>AI 赋能教育</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">文章</a>
+        <a href="about.html">关于</a>
+        <a href="rss.xml" title="RSS 订阅">RSS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>当 <span class="grad">AI</span> 遇见教育</h1>
+      <p>记录大模型、个性化学习与智能教学的一线实践与思考。让技术真正服务于每一个学习者的成长。</p>
+      <div class="hero-badges">
+        <span>🤖 大模型应用</span>
+        <span>🎯 个性化学习</span>
+        <span>📚 智能教学</span>
+        <span>🔬 教育研究</span>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="search" type="text" placeholder="搜索文章标题或摘要…" />
+      </div>
+    </div>
+
+    <div class="tag-bar" id="tagBar"><!-- 标签由 JS 注入 --></div>
+
+    <section style="margin-top:34px">
+      <h2 class="section-title"><span class="bar"></span><span id="listTitle">全部文章</span></h2>
+      <div class="post-grid" id="postGrid"><!-- 文章卡片由 JS 注入 --></div>
+      <div class="empty-state" id="emptyState" style="display:none">没有找到匹配的文章 🔍</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © <span id="year"></span> AI 赋能教育 · 用技术点亮每一个学习瞬间 ·
+      <a href="about.html">关于本站</a> · <a href="rss.xml">RSS 订阅</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/marked.umd.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // 用 manifest 中的真实站点地址修正 canonical 与 og:url（SEO 友好）
+    fetch("content/manifest.json").then(function (r) { return r.json(); }).then(function (m) {
+      var base = ((m.site && m.site.url) || location.origin).replace(/\/+$/, "");
+      var u = base + "/";
+      var c = document.getElementById("canonical"); if (c) c.href = u;
+      var og = document.querySelector('meta[property="og:url"]'); if (og) og.content = u;
+    }).catch(function () {});
+  </script>
+</body>
+</html>

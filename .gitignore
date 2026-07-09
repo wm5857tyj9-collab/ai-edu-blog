@@ -1,0 +1,12 @@
+# 依赖与构建产物（marked 已本地化到 assets/js/）
+node_modules/
+
+# 本地开发
+server.js
+
+# 临时文件
+_test_*.js
+
+# OS
+.DS_Store
+Thumbs.db

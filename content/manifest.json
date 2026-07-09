@@ -1,0 +1,56 @@
+{
+  "site": {
+    "title": "AI 赋能教育",
+    "description": "关注 AI 与教育融合的个人博客",
+    "url": "https://wm5857tyj9-collab.github.io/ai-edu-blog",
+    "lang": "zh-CN",
+    "author": "育见 AI"
+  },
+  "posts": [
+    {
+      "slug": "ai-tutor-revolution",
+      "title": "AI 导师：个性化学习的革命",
+      "date": "2026-07-08",
+      "author": "育见 AI",
+      "reading": "8 分钟",
+      "tags": ["个性化学习", "大模型", "智能辅导"],
+      "summary": "当一位老师面对 50 个学生，个性化往往是奢望。大模型让'一对一专属导师'第一次具备了规模化普及的可能。"
+    },
+    {
+      "slug": "teacher-freeup",
+      "title": "用 AI 把老师从重复劳动中解放出来",
+      "date": "2026-07-06",
+      "author": "育见 AI",
+      "reading": "7 分钟",
+      "tags": ["教师减负", "智能教学", "自动化"],
+      "summary": "备课、批改、出题消耗了老师过半精力。AI 不是来抢饭碗的，而是来'洗碗'的——把老师还给学生。"
+    },
+    {
+      "slug": "learning-analytics",
+      "title": "学习分析：用数据 early-warning 掉队的学生",
+      "date": "2026-07-04",
+      "author": "育见 AI",
+      "reading": "6 分钟",
+      "tags": ["学习分析", "数据驱动", "智能教学"],
+      "summary": "教育的悲剧常不是'教不会'，而是'没及时发现'。学习分析结合 AI，让早期预警成为可能。"
+    },
+    {
+      "slug": "ai-literacy",
+      "title": "AI 素养：未来十年最重要的底层能力",
+      "date": "2026-07-02",
+      "author": "育见 AI",
+      "reading": "6 分钟",
+      "tags": ["AI素养", "大模型", "教育研究"],
+      "summary": "当 AI 成为像水电一样的基础设施，真正的分水岭不再是会不会用工具，而是有没有 AI 素养。"
+    },
+    {
+      "slug": "build-mini-tutor",
+      "title": "从 0 到 1：搭一个最小可用的 AI 学习助手",
+      "date": "2026-06-30",
+      "author": "育见 AI",
+      "reading": "9 分钟",
+      "tags": ["实践教程", "大模型", "自动化"],
+      "summary": "理论说了这么多，动手做一个才踏实。本文用最少依赖，搭一个能问答与推荐资源的迷你助手原型。"
+    }
+  ]
+}
